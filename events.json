@@ -11075,5 +11075,27 @@
             "organisingBody": null,
             "contact": null
         }
+    },
+    {
+        "title": "International Day of Persons with Disabilities 2026",
+        "start": "2026-12-03T00:00:00",
+        "end": "2026-12-03T00:00:00",
+        "extendedProps": {
+            "description": null,
+            "venue": null,
+            "organisingBody": null,
+            "contact": null
+        }
+    },
+    {
+        "title": "Japanese Film Festival",
+        "start": "2026-12-12T00:00:00",
+        "end": "2026-12-13T00:00:00",
+        "extendedProps": {
+            "description": null,
+            "venue": null,
+            "organisingBody": null,
+            "contact": null
+        }
     }
 ]
