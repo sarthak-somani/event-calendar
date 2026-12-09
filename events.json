@@ -11108,5 +11108,27 @@
             "organisingBody": "CSL, IITB",
             "contact": null
         }
+    },
+    {
+        "title": "SRTMI (Ministry of Steel) R&D Connect at ASPIRE",
+        "start": "2026-12-11T00:00:00",
+        "end": "2026-12-11T00:00:00",
+        "extendedProps": {
+            "description": "SRTMI (Ministry of Steel) R&D Connect event.",
+            "venue": "ASPIRE",
+            "organisingBody": "SRTMI (Ministry of Steel)",
+            "contact": null
+        }
+    },
+    {
+        "title": "Particle Image Velocimetry (PIV) Workshop",
+        "start": "2026-12-12T00:00:00",
+        "end": "2026-12-12T00:00:00",
+        "extendedProps": {
+            "description": null,
+            "venue": null,
+            "organisingBody": null,
+            "contact": null
+        }
     }
 ]
