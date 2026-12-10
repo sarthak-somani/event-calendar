@@ -11130,5 +11130,16 @@
             "organisingBody": null,
             "contact": null
         }
+    },
+    {
+        "title": "Institute Lecture by Prof. Gautam I. Menon",
+        "start": "2027-01-13T00:00:00",
+        "end": "2027-01-13T00:00:00",
+        "extendedProps": {
+            "description": "Institute Lecture by Prof. Gautam I. Menon",
+            "venue": null,
+            "organisingBody": null,
+            "contact": null
+        }
     }
 ]
