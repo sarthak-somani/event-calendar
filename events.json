@@ -11174,5 +11174,16 @@
             "organisingBody": "IIT Bombay",
             "contact": null
         }
+    },
+    {
+        "title": "Institute Colloquium by Prof. Hossein Sadeghpour",
+        "start": "2027-01-08T00:00:00",
+        "end": "2027-01-08T00:00:00",
+        "extendedProps": {
+            "description": "Institute Colloquium by Prof. Hossein Sadeghpour",
+            "venue": null,
+            "organisingBody": null,
+            "contact": null
+        }
     }
 ]
