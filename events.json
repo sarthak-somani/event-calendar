@@ -11185,5 +11185,16 @@
             "organisingBody": null,
             "contact": null
         }
+    },
+    {
+        "title": "Berkeley MFE Info Session",
+        "start": "2025-01-06T18:30:00",
+        "end": "2025-01-06T18:30:00",
+        "extendedProps": {
+            "description": "Berkeley MFE Info Session | $275 Application Fee Waiver",
+            "venue": "LH101",
+            "organisingBody": "Quant Club \u00d7 UC Berkeley Haas",
+            "contact": null
+        }
     }
 ]
